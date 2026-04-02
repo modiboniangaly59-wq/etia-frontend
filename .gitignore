@@ -1,0 +1,24 @@
+# ============================================
+#  .gitignore — school-frontend/
+#  Renommer ce fichier en : .gitignore
+#  (sans extension, avec le point devant)
+# ============================================
+
+# Modules Node.js
+node_modules/
+
+# Fichiers .env (variables d'environnement)
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Dossier de build (regenerable avec npm run build)
+dist/
+
+# Logs
+*.log
+
+# Fichiers systeme
+.DS_Store
+Thumbs.db
